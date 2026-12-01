@@ -1,6 +1,62 @@
 {
-"updated": "2026-12-01T02:21:49+00:00",
+"updated": "2026-12-01T21:18:39+00:00",
 "news": [
+{
+"date": "2026-12-01",
+"title": "No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser for WoW: Forever",
+"summary": "In a new Blizzard video, Blizzard provides an overview of WoW: Forever's first raids, which includes no Onyxia changes and possible rep-locked bosses. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384036/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser",
+"auto": true
+},
+{
+"date": "2026-12-01",
+"title": "Same Weekly Max-Level Gold Quest as Last Week in WoW: Forever",
+"summary": "With the weekly reset in WoW: Forever, the new gold weekly quest is now available and it's the same one as last week! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384030/same-weekly-max-level-gold-quest-as-last-week-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-01",
+"title": "All Known Biomes in WoW: Forever - Where to Find Them, How to Gear For Them",
+"summary": "In WoW: Forever, many items, such as trinkets, have power increases linked to the biome that the player is in. We've documented all known biomes and their items in our newest guide! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384011/all-known-biomes-in-wow-forever-where-to-find-them-how-to-gear-for-them",
+"auto": true
+},
+{
+"date": "2026-12-01",
+"title": "The Barrow Deeps Raid Will Have Reputation Gated Bosses in WoW Forever",
+"summary": "The latest video on World of Warcraft’s official YouTube channel dives into the first raids of WoW Forever, which open next week on December 9th. Barrow Deeps is a 10-player raid with 8 bosses. The first 5 bosses drop a…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/the-barrow-deeps-raid-will-have-reputation-gated-bosses-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-01",
+"title": "The Drowned City Quests",
+"summary": "In WoW Forever, The Drowned City has quests for both factions, with a portion of them Neutral and thus identical for both Horde and Alliance. Some of the faction quests come with several prerequisites, so this guide…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/the-drowned-city-quests/",
+"auto": true
+},
+{
+"date": "2026-12-01",
+"title": "Leatherworking Patterns Guide",
+"summary": "This guide covers all of the notable Leatherworking patterns in World of Warcraft Forever, including new additions and returning recipes from WoW Classic. We’ll cover where to obtain each pattern, including armor kits,…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/leatherworking-patterns/",
+"auto": true
+},
+{
+"date": "2026-12-01",
+"title": "Tailoring Patterns Guide",
+"summary": "This guide covers all of the notable recipes available for Tailoring in World of Warcraft Forever, including where to learn them. We’ll list the patterns available from reputations, raids, and other sources. In this…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/tailoring-patterns/",
+"auto": true
+},
 {
 "date": "2026-11-30",
 "title": "WoW: Forever Nominated for Players' Voice Award for The Game Awards",
