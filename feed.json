@@ -1,6 +1,38 @@
 {
-"updated": "2026-12-01T21:18:39+00:00",
+"updated": "2026-12-02T17:30:27+00:00",
 "news": [
+{
+"date": "2026-12-02",
+"title": "Earn Azeroth Commerce/Durotar Supply Reputation Faster in WoW: Forever",
+"summary": "In WoW: Forever, players can earn reputation faster with the Azeroth Commerce Authority and Durotar Supply and Logistics with the Forged Delivery Receipts. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=383976/earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-02",
+"title": "Forever Alone: Self-Found and Under-Leveled in Forever",
+"summary": "Forever Alone, Self-Found and Under-Levelled, Bonniesdad plays World of Warcraft: Forever the hardest way possible. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384018/forever-alone-self-found-and-under-leveled-in-forever",
+"auto": true
+},
+{
+"date": "2026-12-02",
+"title": "Krol’Dok Stronghold Quests",
+"summary": "Krol’Dok Stronghold is the capstone dungeon of the Riverglades zone. If you want to complete all its quests, you’ll need to do quite a bit of questing in the area. If you play through the zone organically, you’ll…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/kroldok-stronghold-quests/",
+"auto": true
+},
+{
+"date": "2026-12-02",
+"title": "Leatherworking Specializations Guide",
+"summary": "Once you’ve reached 225 Leatherworking and are at least level 40, you can choose between three specializations: Elemental, Tribal, or Dragonscale Leatherworking. There’s no need to rush into choosing a specialization,…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/leatherworking-specializations/",
+"auto": true
+},
 {
 "date": "2026-12-01",
 "title": "No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser for WoW: Forever",
@@ -55,6 +87,22 @@
 "summary": "This guide covers all of the notable recipes available for Tailoring in World of Warcraft Forever, including where to learn them. We’ll list the patterns available from reputations, raids, and other sources. In this…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/guides/tailoring-patterns/",
+"auto": true
+},
+{
+"date": "2026-12-01",
+"title": "More Health from Stamina & More Powerful Food - WoW: Forever Hotfixes for December 1st",
+"summary": "Blizzard has buffed the health gained from Stamina, while also increasing creature damage in WoW: Forever. In addition, eating or drinking food now restores 25% more health or mana. Continue reading »",
+"category": "Hotfix",
+"url": "https://www.wowhead.com/news=384039/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for",
+"auto": true
+},
+{
+"date": "2026-12-01",
+"title": "Stamina Now Grants More Health Per Point: WoW Forever Hotfixes for December 1",
+"summary": "The latest round of hotfixes for WoW Forever has arrived, bringing some particularly interesting changes to player Health, consumables, and enemy damage, alongside a variety of fixes to classes, items, professions, and…",
+"category": "Hotfix",
+"url": "https://www.warcrafttavern.com/forever/news/stamina-now-grants-more-health-per-point-wow-forever-hotfixes-for-december-1/",
 "auto": true
 },
 {
