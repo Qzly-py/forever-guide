@@ -1,6 +1,118 @@
 {
-"updated": "2026-12-02T17:30:27+00:00",
+"updated": "2026-12-03T19:33:42+00:00",
 "news": [
+{
+"date": "2026-12-03",
+"title": "New Pirate-Themed 10-Player Raid Teased in Forever Podcast",
+"summary": "In the latest WoW: Forever Podcast, developers have teased a new 10 Player Pirate-themed raid coming in the future! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384074/new-pirate-themed-10-player-raid-teased-in-forever-podcast",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "Blizzard Confirms Reputation Locked Bosses in New WoW: Forever Raid",
+"summary": "Lead Encounter Designer Michael Nuthals has confirmed that it will probably take more than a week to unlock the door to the final raid bosses in the Barrow Deeps raid. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384066/blizzard-confirms-reputation-locked-bosses-in-new-wow-forever-raid",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "WoW: Forever Podcast Episode 9: Get Ready for Raiding",
+"summary": "The latest episode of the WoW: Forever podcast has been released, covering everything about raids! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "Break Into Alcaz Prison: New Dungeon in WoW: Forever",
+"summary": "Alcaz Prison is a new dungeon that challenges players in the Level 48-53 bracket in WoW: Forever - take a look at the quests and rewards you'll find inside! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "WoW Forever’s First Legendary, Taldramir, is a Healer Staff",
+"summary": "WoW Forever’s first legendary weapon – Taldramir, the Whispering Wood – was revealed in a livestream right before WoW Forever went live. In this week’s episode of the WoW Forever Podcast, the developers confirmed that…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/wow-forevers-first-legendary-taldramir-is-a-healer-staff/",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "Reputation Gated Bosses Won’t Be Accessible Week 1 of WoW Forever Raids",
+"summary": "In a raid preview video that went live for WoW Forever a couple of days ago, Blizzard revealed that the Barrow Deeps raid will have some bosses that are only accessible after reaching a certain reputation threshold. In…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/reputation-gated-bosses-wont-be-accessible-week-1-of-wow-forever-raids/",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "Some Raid Encounters Will Be Easier With Certain Classes in WoW Forever",
+"summary": "Following a discussion of boss immunities on this week’s WoW Forever Podcast, the developers were asked whether some raid encounters might require certain classes to counter specific mechanics. This conversation occurs…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/some-raid-encounters-will-be-easier-with-certain-classes-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "No Launch Raid Bosses Will Have Damage Immunities in WoW Forever",
+"summary": "Rogues and Feral Druids rejoice: you won’t have to worry about raid bosses being immune to your Bleed effects in WoW Forever, at least for the first set of raids. In today’s episode of the WoW Forever Podcast, which is…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/no-launch-raid-bosses-will-have-damage-immunities-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "Episode 9 of the WoW Forever Podcast Covers Raids",
+"summary": "The official WoW Forever Podcast has returned after its holiday hiatus with Episode 9, diving into the game’s first raids which will be opening next week on December 9th. Host CountdowntoClassic is joined this week by…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "Alcaz Island Prison Quests",
+"summary": "In WoW Forever, Alcaz Island Prison has long been rumored to hold the lost king of Stormwind Varian Wrynn. Many of the dungeon’s quests revolve around that mystery, while others play into the parallels between Alcaz and…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/alcaz-island-prison-quests/",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "Tailoring Leveling Guide (1-300)",
+"summary": "One of the simpler professions to level, Tailoring does not require a secondary profession or any specific gathering skills. The materials can be farmed relatively easily, especially for strong AoE classes. There are a…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/tailoring-leveling/",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "Leatherworking Leveling Guide (1-300)",
+"summary": "Leatherworking starts very cheap to level and can end up very expensive. The last few levels in particular can be spectacularly expensive. Keep that in mind when deciding how far you want to go and what your goals are.…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/leatherworking-leveling/",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "Enchanting Leveling Guide (1-300)",
+"summary": "Enchanting has some wiggle room for improvisation while leveling. Sometimes you will find that one material is incredibly cheap, making it much more efficient to substitute a recipe using that ingredient. There might…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/enchanting-leveling/",
+"auto": true
+},
+{
+"date": "2026-12-03",
+"title": "Engineering Leveling Guide (1-300)",
+"summary": "Engineering is one of few professions that relies heavily on recipes, instead of just their trainer. If you rely solely on trainer recipes, you will drastically increase the price of leveling Engineering with no real…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/engineering-leveling/",
+"auto": true
+},
 {
 "date": "2026-12-02",
 "title": "Earn Azeroth Commerce/Durotar Supply Reputation Faster in WoW: Forever",
