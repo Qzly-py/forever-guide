@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T10:17:22+00:00",
+"updated": "2026-12-04T19:44:28+00:00",
 "news": [
 {
 "date": "2026-12-04",
@@ -7,6 +7,54 @@
 "summary": "A new set of hotfixes has hit WoW Forever, including a few fixes for class abilities, dungeons, and various other odds and ends. Dire Maul Tribute buffs should no longer persist through death, as is the case for all…",
 "category": "Hotfix",
 "url": "https://www.warcrafttavern.com/forever/news/class-fixes-tastyfish-schools-wow-forever-hotfixes-for-december-3/",
+"auto": true
+},
+{
+"date": "2026-12-04",
+"title": "Rogues Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
+"summary": "Blizzard has posted upcoming class tuning before the WoW: Forever raid launch, buffing rogues and tuning Tank Threat! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384100/rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-04",
+"title": "Hunter Nerfed in WoW: Forever Hotfixes",
+"summary": "With new hotfixes on live servers, Hunters have been nerfed! Continue reading »",
+"category": "Hotfix",
+"url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
+"auto": true
+},
+{
+"date": "2026-12-04",
+"title": "Patch 12.2 PTR, Talebound & WoW: Forever Podcast - WoW Weekly Recap",
+"summary": "Blizzard has provided a recap of some of the biggest news for World of Warcraft over the last week, including the Patch 12.2 PTR, Talebound and the WoW: Forever podcast. Continue reading »",
+"category": "Patch",
+"url": "https://www.wowhead.com/news=384097/patch-12-2-ptr-talebound-and-wow-forever-podcast-wow-weekly-recap",
+"auto": true
+},
+{
+"date": "2026-12-04",
+"title": "Burrow Into Blackmaw Hold: New Dungeon in WoW: Forever",
+"summary": "Blackmaw Hold is a new dungeon that challenges players in the Level 55-60 bracket in WoW: Forever - take a look at the quests and rewards you'll find inside! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384056/burrow-into-blackmaw-hold-new-dungeon-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-04",
+"title": "Darkmoon Card Decks Are Not Yet Available in WoW Forever",
+"summary": "Blizzard has responded to player reports about the Darkmoon Faire card decks not providing their quests, saying that this is intended. The decks are assembled from sets of cards that drop from various mobs around the…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/darkmoon-card-decks-are-not-yet-available-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-04",
+"title": "Shaper’s Terrace Quests",
+"summary": "Shaper’s Terrace in WoW Forever offers three quests for each of the factions. Despite the dungeon’s mysterious nature and distant location, the quests inside are fairly straightforward once you get there. They do offer…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/shapers-terrace-quests/",
 "auto": true
 },
 {
