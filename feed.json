@@ -1,6 +1,30 @@
 {
-"updated": "2026-12-09T14:57:59+00:00",
+"updated": "2026-12-10T05:45:02+00:00",
 "news": [
+{
+"date": "2026-12-10",
+"title": "Old Gloomlurker Boss Guide (Hyjal Summit)",
+"summary": "Old Gloomlurker is a swamp lurker boss who guards The Undergrove area of Hyjal Summit. He can be accessed after defeating the first boss of the raid by following the northern path, where he hides in the mist until…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/old-gloomlurker/",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Vexillum Claims World First Hyjal Summit in WoW Forever",
+"summary": "Hyjal Summit has been cleared for the first time in WoW Forever, with Vexillum claiming the World First. Vexillum is a Horde guild on the EU PvP ruleset. Alliance guilds Numen and Progress were ahead of Vexillum for…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/vexillum-claims-world-first-hyjal-summit-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Bandalar Boss Guide (Hyjal Summit)",
+"summary": "Bandalar, Summit Guardian, is the first boss in the Hyjal Summit raid. He is a centaur who guards The Rootspire and must be defeated in order to open the paths that lead further into the instance. Related guides: Raids…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/bandalar/",
+"auto": true
+},
 {
 "date": "2026-12-09",
 "title": "Craftsman’s Writs & Pet Adjustments: WoW Forever Hotfixes for December 8",
@@ -15,6 +39,110 @@
 "summary": "Blizzard announced today that players will be able to turn in their Darkmoon card decks for epic endgame trinkets starting tomorrow, a couple of hours before raids open. So players who have been assembling or holding…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/news/darkmoon-decks-will-be-redeemable-tomorrow-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
+"summary": "Vexillum has cleared Hyjal Summit as the World First guild in the first raid tier of WoW: Forever! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
+"summary": "A new ring can be obtained at Friendly reputation with the Watchers, which players can get from farming trash in the Barrow Deeps raid. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384172/earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "Farm Reputation with Trash Runs to Unlock Later Raid Bosses Faster in WoW: Forever",
+"summary": "Before you start killing bosses in the Barrow Deeps raid, you can farm trash for Friendly reputation to get closer to unlocking the final bosses. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384170/farm-reputation-with-trash-runs-to-unlock-later-raid-bosses-faster-in-wow",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "Tier Token Groupings in WoW: Forever",
+"summary": "Find out which classes you're competing against for your tier tokens in WoW: Forever! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384171/tier-token-groupings-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "New Cloth Healing Pants Grant Double Spell Power at Night in WoW: Forever",
+"summary": "One of the new items from the WoW: Forever raids is cloth healing pants that double their spell power at night. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384169/new-cloth-healing-pants-grant-double-spell-power-at-night-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "World Buffs Apply in All Capital Cities - WoW: Forever Hotfixes for December 9th, 2026",
+"summary": "All capital cities will now apply World Buffs instead of the low-level questing zones, such as The Barrens. Continue reading »",
+"category": "Hotfix",
+"url": "https://www.wowhead.com/news=384166/world-buffs-apply-in-all-capital-cities-wow-forever-hotfixes-for-december-9th",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "Forever Raid Compendium: Barrow Deeps, Onyxia's Lair, and Hyjal Summit",
+"summary": "Forever's first set of raids is live in just a few short hours, and Wowhead has all the guides you need to succeed in your encounters with the new content, from drops to strategies and more! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384159/forever-raid-compendium-barrow-deeps-onyxias-lair-and-hyjal-summit",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "Players Can Now Skin Mobs Above Level 60 in WoW: Forever",
+"summary": "Players can now skin mobs above level 60 in WoW: Forever, including the Beast in Upper Blackrock Spire. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384157/players-can-now-skin-mobs-above-level-60-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "Darkmoon Decks Become Available Today Before Raids Open",
+"summary": "Blizzard has announced that Darkmoon Decks will be available before the raids open today! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384158/darkmoon-decks-become-available-today-before-raids-open",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "Where Will the Story Go Next in WoW: Forever?",
+"summary": "WoW: Forever's story diverges from retail WoW, offering a whole new timeline of possibilities. What new and reimagined zones might Forever take us to in the future, now that raids are almost open? Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=383183/where-will-the-story-go-next-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "WoW Forever’s First Raids Are Now Live",
+"summary": "The first tier of raids for Wow Forever are now accessible, just a little over a month after the game launched. Players can now delve into a retuned version of Onyxia’s Lair along with two brand-new raids, Hyjal Summit…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/wow-forevers-first-raids-are-now-live/",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "Balance Druid Enchants & Consumables",
+"summary": "This guide lists all of the best endgame enchantments and consumables for Balance Druids in WoW Forever with a particular focus on raids. You’ll also find information about how to get each item or enchant. In this…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/balance-druid-enchants-consumables/",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "World Buffs in All Cities: WoW Forever Hotfixes for December 9",
+"summary": "With the first raids of WoW Forever about to go live, Blizzard has posted another round of hotfixes for the game. Most notably, the World Buffs that go out in Stormwind and Orgrimmar will now go out in all faction…",
+"category": "Hotfix",
+"url": "https://www.warcrafttavern.com/forever/news/world-buffs-in-all-cities-wow-forever-hotfixes-for-december-9/",
 "auto": true
 },
 {
