@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T05:45:02+00:00",
+"updated": "2026-12-10T22:56:30+00:00",
 "news": [
 {
 "date": "2026-12-10",
@@ -23,6 +23,94 @@
 "summary": "Bandalar, Summit Guardian, is the first boss in the Hyjal Summit raid. He is a centaur who guards The Rootspire and must be defeated in order to open the paths that lead further into the instance. Related guides: Raids…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/guides/bandalar/",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Taldramir, the Whispering Wood Legendary Now Visible in Game",
+"summary": "The healer legendary, Taldramir, the Whispering Wood, has been revealed! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384188/taldramir-the-whispering-wood-legendary-now-visible-in-game",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Over 300 New Items Discovered from the WoW: Forever's Newest Raids",
+"summary": "Over 300 new items were discovered yesterday from WoW: Forever's first raid tier and we're highlighting some of the coolest new items! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "The Dawn Waker Secret has been Solved in WoW: Forever (For Now?)",
+"summary": "The Secret Finding Discord seems to have discovered the end of the Dawn Waker secret in WoW: Forever - but could there be more to come? Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384178/the-dawn-waker-secret-has-been-solved-in-wow-forever-for-now",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Holy Paladin and Restoration Shamans Struggling in WoW: Forever Raids",
+"summary": "Players have quickly identified how weak Holy Paladins and Restoration Shamans feel in WoW: Forever's newest raids, as Kris Zierhut comments on the podcast that Holy Paladin is the best single-target healer. Continue…",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384183/holy-paladin-and-restoration-shamans-struggling-in-wow-forever-raids",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "WoW: Forever Podcast Episode 10: Design Philosophy",
+"summary": "The last episode of the WoW: Forever podcast for 2026 has been released, covering Blizzard's design philosophy for WoW: Forever! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384182/wow-forever-podcast-episode-10-design-philosophy",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Josh \"Aggrend\" Greenfield Responds to WoW: Forever's Raid Difficulty",
+"summary": "Josh \"Aggrend\" Greenfield has shared his thoughts on the WoW: Forever raid difficulty on social media. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384181/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Find a Crafter with Wowhead's New Tool",
+"summary": "A common struggle in raiding is finding crafters for all the consumables, gear, enchants, and more. Find exactly who you're looking for with no fuss using the Find a Crafter tool! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384160/find-a-crafter-with-wowheads-new-tool",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Ancient of Decay Boss Guide (Hyjal Summit)",
+"summary": "Ancient of Decay is a giant tree guardian boss who guards the Verdant Labyrinth area of Hyjal Summit. He can be reached immediately after defeating the first boss of the raid by following the path to the east. He must…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/ancient-of-decay/",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Episode 10 of the WoW Forever Podcast Discusses Design Philosophy",
+"summary": "The official WoW Forever Podcast is back this week with Episode 10, exploring the developers’ design philosophy following the launch of the game’s first raids yesterday. Senior Game Designer Josh “Aggrend” Greenfield…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/episode-10-of-the-wow-forever-podcast-discusses-design-philosophy/",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Aggrend: “Raids Were a Bit Harder Than We Expected” in WoW Forever",
+"summary": "The first batch of WoW Forever raids opened last night, and most of the current community discourse is around their difficulty. Senior Game Designer Josh Greenfield, AKA Aggrend, has chimed in to the conversation on X,…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/aggrend-raids-were-a-bit-harder-than-we-expected-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Anara Chillwind Boss Guide (Hyjal Summit)",
+"summary": "Anara Chillwind is a night elf priestess found in the Southern Peaks area of the Hyjal Summit raid. She is encountered when following the southern path after clearing the first boss. She must be defeated to continue…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/anara-chillwind/",
 "auto": true
 },
 {
@@ -143,6 +231,14 @@
 "summary": "With the first raids of WoW Forever about to go live, Blizzard has posted another round of hotfixes for the game. Most notably, the World Buffs that go out in Stormwind and Orgrimmar will now go out in all faction…",
 "category": "Hotfix",
 "url": "https://www.warcrafttavern.com/forever/news/world-buffs-in-all-cities-wow-forever-hotfixes-for-december-9/",
+"auto": true
+},
+{
+"date": "2026-12-09",
+"title": "Emergency Realm Maintenance Tonight for WoW: Forever",
+"summary": "Blizzard has announced emergency WoW: Forever realm maintenance tonight to fix a critical issue. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384176/emergency-realm-maintenance-tonight-for-wow-forever",
 "auto": true
 },
 {
