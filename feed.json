@@ -1,6 +1,22 @@
 {
-"updated": "2026-12-10T22:56:30+00:00",
+"updated": "2026-12-11T12:04:22+00:00",
 "news": [
+{
+"date": "2026-12-11",
+"title": "Shaman Totems Guide",
+"summary": "One of the most foundational parts of the Shaman class is their ability to imbue totems with elemental strength to deal damage, provide utility, or give powerful buffs. This guide is going to go over the various types…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/shaman-totems/",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "What Specs Were Used for World First Raids in WoW Forever?",
+"summary": "The race to world first in Mount Hyjal, the first raid tier of WoW Forever, ended the same night it started. Despite this, the raid did present a significant challenge, and the race was very close throughout. Vexillum…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+"auto": true
+},
 {
 "date": "2026-12-10",
 "title": "Old Gloomlurker Boss Guide (Hyjal Summit)",
@@ -111,6 +127,46 @@
 "summary": "Anara Chillwind is a night elf priestess found in the Southern Peaks area of the Hyjal Summit raid. She is encountered when following the southern path after clearing the first boss. She must be defeated to continue…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/guides/anara-chillwind/",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "World of Warcraft Coming to Secret Level Season 2 on Prime Video",
+"summary": "Announced at the Game Awards, World of Warcraft is coming to Season 2 of Secret Level on Prime Video! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384193/world-of-warcraft-coming-to-secret-level-season-2-on-prime-video",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Reset Cheese Fixed on Drakkisath in UBRS - WoW: Forever Hotfixes for December 10th",
+"summary": "Blizzard has posted hotfixes for today, which includes removing the reset cheese from the last boss in UBRS and nerfs to Barrow Deeps and Hyjal Summit raids. Continue reading »",
+"category": "Hotfix",
+"url": "https://www.wowhead.com/news=384192/reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-december-10th",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit - 25% Melee Damage Across the Board",
+"summary": "Blizzard has pushed massive nerfs to the new raids in WoW: Forever, reducing the health and damage of many enemies in the raids. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Gharalis the Abyssal Boss Guide (Hyjal Summit)",
+"summary": "Gharalis the Abyssal is an undead diemetradon boss found swimming in the depths of The Undergrove of Hyjal Summit. He can be reached after defeating Old Gloomlurker and must be defeated to continue to Kathris the…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/gharalis-the-abyssal/",
+"auto": true
+},
+{
+"date": "2026-12-10",
+"title": "Barrow Deeps & Hyjal Summit Raid Nerfs: WoW Forever Hotfixes for December 10",
+"summary": "As indicated by a tweet from Aggrend earlier today, Blizzard has recognized that WoW Forever’s first raids were a bit overtuned at launch and have swiftly moved to scale them back, just a day after they went live. The…",
+"category": "Hotfix",
+"url": "https://www.warcrafttavern.com/forever/news/barrow-deeps-hyjal-summit-raid-nerfs-wow-forever-hotfixes-for-december-10/",
 "auto": true
 },
 {
