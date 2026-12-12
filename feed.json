@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T05:55:11+00:00",
+"updated": "2026-12-12T22:19:51+00:00",
 "news": [
 {
 "date": "2026-12-12",
@@ -7,6 +7,54 @@
 "summary": "Following the release of the first WoW Forever raids two days ago, Blizzard has been making a lot of adjustments in response to player feedback. Bosses have seen some nerfs and consumables have been made cheaper, and…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/news/raid-gear-is-getting-buffed-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-12",
+"title": "Amethrax Boss Guide (Barrow Deeps)",
+"summary": "Amethrax is one of the more chaotic fights in Barrow Deeps. Prepare for an overload of purple! In this guide: Composition | Strategy | Loot Related guides: Raids Overview | Barrow Deeps Raid Guide Amethrax in WoW Forever",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/amethrax/",
+"auto": true
+},
+{
+"date": "2026-12-12",
+"title": "Well of Sorrow Boss Guide (Barrow Deeps)",
+"summary": "Well of Sorrows is likely the last boss you will fight of the initial 5 available in Barrow Deeps. For most groups, this will be the most difficult so far, and will likely take some practice. Players familiar with…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/well-of-sorrow/",
+"auto": true
+},
+{
+"date": "2026-12-12",
+"title": "Khalith the Dreadspinner & Broodweaver Arrax Boss Guide (Barrow Deeps)",
+"summary": "Khalith the Dreadspinner & Broodweaver Arrax are a duo of spiders in Barrow Deeps that will feel pretty familiar to some Classic players. These bosses need to die at the same-ish time, so don’t ignore either one! In…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/khalith-the-dreadspinner/",
+"auto": true
+},
+{
+"date": "2026-12-12",
+"title": "Elder Tangleclaw Boss Guide (Barrow Deeps)",
+"summary": "Elder Tangleclaw is likely the second boss you will fight in Barrow Deeps, and can be one of the more difficult. This fight revolves around prioritizing different targets and coordinating as a group. In this guide:…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/elder-tangleclaw/",
+"auto": true
+},
+{
+"date": "2026-12-12",
+"title": "Chillhowl Boss Guide (Barrow Deeps)",
+"summary": "Chillhowl is the first boss you’ll come across if you entered through the Winterspring entrance of Barrow Deeps. This overgrown yeti is behind a handful of elementals and various other frosty enemies. In this guide:…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/chillhowl/",
+"auto": true
+},
+{
+"date": "2026-12-12",
+"title": "Healer Tuning & Warrior Buffs Coming to WoW Forever",
+"summary": "It’s been a couple of days since the first raids launched in WoW Forever, and Blizzard has been rolling out a variety of adjustments to smooth out the new content, from reduced costs for consumables to buffs for the new…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/healer-tuning-warrior-buffs-coming-to-wow-forever/",
 "auto": true
 },
 {
@@ -127,6 +175,14 @@
 "summary": "Kathris the Haunted is the last boss of The Undergrove wing in Hyjal Summit. She is introduced during the Gharalis the Abyssal fight and then fought in a separate encounter deeper in the instance. This boss is…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/guides/kathris-the-haunted/",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "Holy Paladin, Restoration Shaman and Warrior Buffs Coming Next Week - Upcoming WoW: Forever Class Tuning Incoming",
+"summary": "Blizzard has announced some large Holy Paladin and Restoration Shaman buffs coming next week, alongside some warrior buffs. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384207/holy-paladin-and-restoration-shaman-buffs-coming-next-week-upcoming-wow-forever",
 "auto": true
 },
 {
