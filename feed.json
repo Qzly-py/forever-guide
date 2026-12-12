@@ -1,6 +1,14 @@
 {
-"updated": "2026-12-11T12:04:22+00:00",
+"updated": "2026-12-12T05:55:11+00:00",
 "news": [
+{
+"date": "2026-12-12",
+"title": "Raid Gear is Getting Buffed in WoW Forever",
+"summary": "Following the release of the first WoW Forever raids two days ago, Blizzard has been making a lot of adjustments in response to player feedback. Bosses have seen some nerfs and consumables have been made cheaper, and…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/raid-gear-is-getting-buffed-in-wow-forever/",
+"auto": true
+},
 {
 "date": "2026-12-11",
 "title": "Shaman Totems Guide",
@@ -15,6 +23,110 @@
 "summary": "The race to world first in Mount Hyjal, the first raid tier of WoW Forever, ended the same night it started. Despite this, the raid did present a significant challenge, and the race was very close throughout. Vexillum…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "More Changes to Anara Chillwind in Hyjal Summit - WoW: Forever Hotfixes for December 11th",
+"summary": "Blizzard has posted hotfixes for today, which include more changes to the Anara Chillwind encounter in Hyjal Summit. Continue reading »",
+"category": "Hotfix",
+"url": "https://www.wowhead.com/news=384203/more-changes-to-anara-chillwind-in-hyjal-summit-wow-forever-hotfixes-for",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "Blizzard Increasing Item Level of Some Drops in Barrow Deeps and Hyjal Summit Raids",
+"summary": "Blizzard has announced that they are improving the item level of drops in the latter half of Barrow Deeps and Hyjal Summit, and improving the usefulness of items in the first half of the raids. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384202/blizzard-increasing-item-level-of-some-drops-in-barrow-deeps-and-hyjal-summit",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "Undermine Supply Crates Now Drop More Valuable Rewards",
+"summary": "The Undermine Supply Crates bought with Reals are now much more lucrative and can now drop Dark Runes and Death Lotus! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384201/undermine-supply-crates-now-drop-more-valuable-rewards",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "Adjustments to WoW: Forever Consumables Now Live - Duration Increases and Reductions to Herb Costs",
+"summary": "Blizzard has announced adjustments to WoW: Forever consumables, which increase the duration of some Elixirs and reduce the herb cost of many recipes. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384200/adjustments-to-wow-forever-consumables-now-live-duration-increases-and",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "Josh Greenfield Announces Significant Reduction to Consumable Cost Coming in WoW: Forever",
+"summary": "Josh Greenfield has announced on social media that the resource costs of many consumables will be significantly reduced soon in WoW: Forever. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384199/josh-greenfield-announces-significantly-reduction-to-consumable-cost-coming-in",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "WoW: Forever Raids, Forever Podcast, Midnight Season 3 Delves - WoW Weekly",
+"summary": "Blizzard has released a recap of the biggest WoW news this week, which includes the WoW: Forever raids, a new WoW: Forever podcast, and details about Midnight Season 3 delves. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384197/wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "Mage and Priest Shields Buffed in Latest Hotfixes for WoW: Forever",
+"summary": "With hotfixes that are now on live servers, shields from Mages and Priests have been buffed. Continue reading »",
+"category": "Hotfix",
+"url": "https://www.wowhead.com/news=384196/mage-and-priest-shields-buffed-in-latest-hotfixes",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "New Level 60 Only Zone Content Coming in Future Patch",
+"summary": "During the WoW: Forever podcast, Blizzard has teased a new level 60-only zone coming soon! Continue reading »",
+"category": "Patch",
+"url": "https://www.wowhead.com/news=384185/new-level-60-only-zone-content-coming-in-future-patch",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "Sylvestris Dusksong Boss Guide (Hyjal Summit)",
+"summary": "Sylvestris Dusksong is the last boss of the Verdant Labyrinth wing in Hyjal Summit. She is accompanied by a Wild God, Stormwraith, with whom she shares health. She must be cleared in order to gain access to the last…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/sylvestris-dusksong/",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "Alchemy & Supply Crate Changes: WoW Forever Hotfixes for December 11",
+"summary": "Following up on Aggrend’s tweet about the cost of consumables earlier today, Blizzard has posted a full summary of the hotfixes that went live for Alchemy and Damaged Undermine Supply Crates. Many consumables crafted…",
+"category": "Hotfix",
+"url": "https://www.warcrafttavern.com/forever/news/alchemy-supply-crate-changes-wow-forever-hotfixes-for-december-11/",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "Time-Lost Battalion Boss Guide (Hyjal Summit)",
+"summary": "The Time-Lost Battalion is a trio of bosses who are encountered in the Verdant Labyrinth of Hyjal Summit. They become accessible after defeating the Ancient of Decay and open the path to Sylvestris Dusksong. This is a…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/time-lost-battalion/",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "Undermine Real Crates Buffed, Consume Crafting Costs Reduced in WoW Forever",
+"summary": "The concerns around consumable costs for raids have been addressed in a new post from Aggrend on X. This post details that Undermine Real Crates have been hotfixed to increase the value and quantity of items within.…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/undermine-real-crates-buffed-consume-crafting-costs-reduced-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-11",
+"title": "Kathris the Haunted Boss Guide (Hyjal Summit)",
+"summary": "Kathris the Haunted is the last boss of The Undergrove wing in Hyjal Summit. She is introduced during the Gharalis the Abyssal fight and then fought in a separate encounter deeper in the instance. This boss is…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/kathris-the-haunted/",
 "auto": true
 },
 {
