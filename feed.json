@@ -1,6 +1,30 @@
 {
-"updated": "2026-12-15T14:00:46+00:00",
+"updated": "2026-12-16T06:59:35+00:00",
 "news": [
+{
+"date": "2026-12-16",
+"title": "Even More Raid Nerfs Are Coming to WoW Forever",
+"summary": "Blizzard has already posted a couple of rounds of adjustments to reduce the difficulty of WoW Forever’s first trio of raids: Barrow Deeps, Hyjal Summit, and Onyxia’s Lair. Even after another set of nerfs went live with…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/even-more-raid-nerfs-are-coming-to-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-16",
+"title": "New Streamer Mode Options Available on the WoW Forever PTR",
+"summary": "The mysterious Patch 1.60.2 has gone live on the WoW Forever PTR, and we noticed some new settings in the options menu. Under Accessibility -> Interface, there’s now a whole section of Streamer Options. Enabling…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/new-streamer-mode-options-available-on-the-wow-forever-ptr/",
+"auto": true
+},
+{
+"date": "2026-12-16",
+"title": "WoW Forever Patch 1.60.2 is on the PTR & Includes Skyborne SD Models",
+"summary": "Blizzard has opened the WoW Forever PTR for Patch 1.60.2, with no information yet given about what it contains. However, immediately upon logging in to create a character, we noticed that the Skyborne SD models are now…",
+"category": "Patch",
+"url": "https://www.warcrafttavern.com/forever/news/wow-forever-patch-1-60-2-is-on-the-ptr-includes-skyborne-sd-models/",
+"auto": true
+},
 {
 "date": "2026-12-15",
 "title": "The Feast of Winter Veil Holiday Event Has Begun in WoW Forever",
@@ -15,6 +39,110 @@
 "summary": "Blizzard has posted the promised buffs for raid gear in WoW Forever, with most loot from Barrow Deeps, Hyjal Summit, and Onyxia’s Lair affected. A few miscellaneous fixes were posted alongside these changes for quests…",
 "category": "Hotfix",
 "url": "https://www.warcrafttavern.com/forever/news/raid-gear-buffs-wow-forever-hotfixes-for-december-14/",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "Blizzard Acknowledges Consumble Issue with WoW: Forever Raids - Almost Every Encounter Will Be Nerfed Soon",
+"summary": "Blizzard has acknowledged the consumable issue with the WoW: Forever raids and almost every encounter will have \"impactful reductions\" the health and damage. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384256/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "Over 250 More Items Buffed in WoW: Forever Hotfixes - PvP Gear, Tier Gear & Barrow Deeps Rep Rings",
+"summary": "Over 250 more items were buffed in today's hotfixes, including PvP Gear, Tier Gear & Barrow Deeps reputation rings. Continue reading »",
+"category": "Hotfix",
+"url": "https://www.wowhead.com/news=384255/over-250-more-items-buffed-in-wow-forever-hotfixes-pvp-gear-tier-gear-and-barrow",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "SD Models for Skyborne and Skyborne Druid Forms Revealed on Forever PTR",
+"summary": "The Forever PTR is now available, and the SD models for Skyborne and their Druid forms have been revealed! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384253/sd-models-for-skyborne-and-skyborne-druid-forms-revealed-on-forever-ptr",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "Health and Damage Nerfs to Barrow Deeps and Hyjal Summit Raids - WoW: Forever Hotfixes for December 15, 2026",
+"summary": "Blizzard has posted the official hotfixes for today, which includes health and damage nerfs to the Barrow Deeps and Hyjal Summit raids. Continue reading »",
+"category": "Hotfix",
+"url": "https://www.wowhead.com/news=384248/health-and-damage-nerfs-to-barrow-deeps-and-hyjal-summit-raids-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "Hidden Ninth Boss Discovered in Barrow Deeps Raid - WoW: Forever",
+"summary": "A hidden ninth boss has been discovered in Barrow Deeps after you defeat Sonya Darkhollow! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384247/hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "How to Open the Locked Doors in Barrow Deeps to Fight Final Raid Bosses",
+"summary": "Here's how to open the locked doors in the Barrow Deeps raid to encounter the final raid bosses. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384168/how-to-open-the-locked-doors-in-barrow-deeps-to-fight-final-raid-bosses",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "Ice Bear Claims World First 22/22 Raid Tier Completion in WoW: Forever",
+"summary": "Congratulations to Ice Bear, who has claimed the World First 22/22 raid tier completion in WoW: Forever! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384244/ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "Final Boss Nerfed - Barrow Deeps and Hyjal Summit Raid Nerfs in WoW: Forever",
+"summary": "Some stealth nerfs have hit the new WoW: Forever raids with the weekly reset, which include a nerf to the final boss of Hyjal Summit. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384243/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "Backpedal as Fast as a Mount with New Trinket - Initial Items from Final Bosses of Barrow Deeps Raid",
+"summary": "As the final bosses of the Barrow Deeps are now available, new items have been revealed, including an item that lets you backpedal much faster! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384242/backpedal-as-fast-as-a-mount-with-new-trinket-initial-look-at-items-from-final",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "Weekly Gold Quest Returns to Blackmaw Hold, Sunken Temple and Shaper's Terrace in WoW: Forever",
+"summary": "After a week off, the Weekly Gold quest has returned to some of the least run end-game dungeons in WoW: Forever. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384237/weekly-gold-quest-returns-to-blackmaw-hold-sunken-temple-and-shapers-terrace-in",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "Class Adjustments & Raid Nerfs: WoW Forever Hotfixes for December 15",
+"summary": "With weekly maintenance today, Blizzard pushed forward several class changes that were teased last week for healers and Warriors in WoW Forever. In addition to those changes, numerous hotfixes have been posted for the…",
+"category": "Hotfix",
+"url": "https://www.warcrafttavern.com/forever/news/class-adjustments-raid-nerfs-wow-forever-hotfixes-for-december-15/",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "PvP Gear Will Be Buffed in WoW Forever",
+"summary": "Following yesterday’s buffs to raid gear in WoW Forever, players have been asking whether any such adjustments will be made to PvP gear. Blizzard has responded that they do plan to make some updates to PvP items in a…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/pvp-gear-will-be-buffed-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-15",
+"title": "Feast of Winter Veil Holiday Event Guide",
+"summary": "The Feast of Winter Veil is a special holiday event that comes around once a year in WoW Forever, bringing festive quests, unique rewards, and cozy decorations to major cities and inns. Visit Ironforge or Orgrimmar to…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/feast-of-winter-veil/",
 "auto": true
 },
 {
