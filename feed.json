@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T06:59:35+00:00",
+"updated": "2026-12-16T18:00:42+00:00",
 "news": [
 {
 "date": "2026-12-16",
@@ -23,6 +23,14 @@
 "summary": "Blizzard has opened the WoW Forever PTR for Patch 1.60.2, with no information yet given about what it contains. However, immediately upon logging in to create a character, we noticed that the Skyborne SD models are now…",
 "category": "Patch",
 "url": "https://www.warcrafttavern.com/forever/news/wow-forever-patch-1-60-2-is-on-the-ptr-includes-skyborne-sd-models/",
+"auto": true
+},
+{
+"date": "2026-12-16",
+"title": "Earn 12 Legacy Points from Upcoming Hardcore Legacy Achievements in WoW: Forever",
+"summary": "We've learned of 12 new Legacy achievements you can complete in the Hardcore ruleset. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384263/earn-12-legacy-points-from-upcoming-hardcore-legacy-achievements-in-wow-forever",
 "auto": true
 },
 {
