@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T00:13:05+00:00",
+"updated": "2026-12-17T06:02:49+00:00",
 "news": [
 {
 "date": "2026-12-16",
@@ -87,6 +87,22 @@
 "summary": "The Hardcore ruleset for WoW Forever will go live on February 4, 2027, bringing a challenging new way to approach the game with some new rules and features, all designed around the central mechanic of death being…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules/",
+"auto": true
+},
+{
+"date": "2026-12-16",
+"title": "Wild King Health Nerfed by 60% - Absolutely Massive Nerfs to Barrow Deeps and Hyjal Summit",
+"summary": "Blizzard has announced absolutely massive nerfs to Barrow Deeps and Hyjal Summit, which include a 60% health nerf to the Wild King. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384273/wild-king-nerfed-by-60-health-absolutely-massive-nerfs-to-barrow-deeps-and-hyjal",
+"auto": true
+},
+{
+"date": "2026-12-16",
+"title": "Blizzard Confirms Raid Lockouts Reset Correctly Despite Group Finder UI Showing Otherwise",
+"summary": "Blizzard has confirmed that raid lockouts have reset correctly, despite the group finder UI showing otherwise. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384272/blizzard-confirms-raid-lockouts-reset-correctly-despite-group-finder-ui-showing",
 "auto": true
 },
 {
