@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T18:30:46+00:00",
+"updated": "2026-12-17T22:51:06+00:00",
 "news": [
 {
 "date": "2026-12-17",
@@ -31,6 +31,14 @@
 "summary": "Blizzard has released a new video highlighting professions and campfire features in WoW: Forever. Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=384281/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in",
+"auto": true
+},
+{
+"date": "2026-12-17",
+"title": "Should WoW: Forever Introduce Raid Consumable Vendors?",
+"summary": "Raids are finally here in WoW: Forever, and there's been lots of community discussion about difficulty, consumables, and what a raid should actually be. Should consumables be added to vendors to reduce the cost?…",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors",
 "auto": true
 },
 {
