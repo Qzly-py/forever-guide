@@ -1,6 +1,30 @@
 {
-"updated": "2026-12-17T06:02:49+00:00",
+"updated": "2026-12-17T13:17:10+00:00",
 "news": [
+{
+"date": "2026-12-17",
+"title": "Additional Changes to Last Two Bosses of Hyjal Summit",
+"summary": "The last two bosses for Hyjal Summit have two changes that don't match the announced nerfs. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384276/additional-changes-to-last-two-bosses-of-hyjal-summit",
+"auto": true
+},
+{
+"date": "2026-12-17",
+"title": "POLAR Claims World First Barrow Deeps in WoW Forever",
+"summary": "Barrow Deeps has been fully cleared for the first time in WoW Forever, including the surprise bonus boss Umbrinoth that was discovered yesterday. The World First was claimed by POLAR, an Alliance guild on the US-PvP…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/polar-claims-world-first-barrow-deeps-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-17",
+"title": "Even More Raid Nerfs: WoW Forever Hotfixes for December 16",
+"summary": "With the second week of raids underway and the Hardcore ruleset now on the PTR, Blizzard has posted a rather long list of hotfixes for WoW Forever today, almost all centered around the Barrow Deeps, Hyjal Summit, and…",
+"category": "Hotfix",
+"url": "https://www.warcrafttavern.com/forever/news/even-more-raid-nerfs-wow-forever-hotfixes-for-december-16/",
+"auto": true
+},
 {
 "date": "2026-12-16",
 "title": "Even More Raid Nerfs Are Coming to WoW Forever",
