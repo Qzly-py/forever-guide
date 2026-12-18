@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T02:25:28+00:00",
+"updated": "2026-12-18T09:44:12+00:00",
 "news": [
 {
 "date": "2026-12-18",
@@ -7,6 +7,54 @@
 "summary": "Another day, another round of hotfixes for WoW Forever! There are a few fixes for the Barrow Deeps and Hyjal Summit following some steep nerfs to both raids over the last several days. There are also some fixes for the…",
 "category": "Hotfix",
 "url": "https://www.warcrafttavern.com/forever/news/more-herbs-per-node-more-black-lotus-wow-forever-hotfixes-for-december-17/",
+"auto": true
+},
+{
+"date": "2026-12-18",
+"title": "Rogue Pre-Raid Best in Slot (BiS) Gear Guide",
+"summary": "This guide covers all of the best pre-raid gear that is available for Rogues in WoW Forever, including best-in-slot equipment from dungeons, reputations, professions, and quests. In this guide: Armor | Accessories |…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/rogue-pre-raid-bis/",
+"auto": true
+},
+{
+"date": "2026-12-18",
+"title": "Mage Pre-Raid Best in Slot (BiS) Gear Guide",
+"summary": "This guide covers all of the best pre-raid gear that is available for Mages in WoW Forever, including best-in-slot equipment from dungeons, reputations, professions, and quests. In this guide: Armor | Accessories |…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/mage-pre-raid-bis/",
+"auto": true
+},
+{
+"date": "2026-12-18",
+"title": "Rogue Enchants & Consumables",
+"summary": "This guide lists all of the best endgame enchants and consumables for Rogues in WoW Forever with a particular focus on raids. You’ll also find information about how to get each item or enchant. In this guide: Enchants |…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/rogue-enchants-consumables/",
+"auto": true
+},
+{
+"date": "2026-12-18",
+"title": "Frost Mage Enchants & Consumables",
+"summary": "This guide lists all of the best endgame enchants and consumables for Frost Mages in WoW Forever with a particular focus on raids. You’ll also find information about how to get each item or enchant. In this guide:…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/frost-mage-enchants-consumables/",
+"auto": true
+},
+{
+"date": "2026-12-18",
+"title": "Fire Mage Enchants & Consumables",
+"summary": "This guide lists all of the best endgame enchants and consumables for Fire Mages in WoW Forever with a particular focus on raids. You’ll also find information about how to get each item or enchant. In this guide:…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/fire-mage-enchants-consumables/",
+"auto": true
+},
+{
+"date": "2026-12-18",
+"title": "Arcane Mage Enchants & Consumables",
+"summary": "This guide lists all of the best endgame enchants and consumables for Arcane Mages in WoW Forever with a particular focus on raids. You’ll also find information about how to get each item or enchant. In this guide:…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/arcane-mage-enchants-consumables/",
 "auto": true
 },
 {
