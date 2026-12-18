@@ -1,6 +1,14 @@
 {
-"updated": "2026-12-17T22:51:06+00:00",
+"updated": "2026-12-18T02:25:28+00:00",
 "news": [
+{
+"date": "2026-12-18",
+"title": "More Herbs Per Node & More Black Lotus: WoW Forever Hotfixes for December 17",
+"summary": "Another day, another round of hotfixes for WoW Forever! There are a few fixes for the Barrow Deeps and Hyjal Summit following some steep nerfs to both raids over the last several days. There are also some fixes for the…",
+"category": "Hotfix",
+"url": "https://www.warcrafttavern.com/forever/news/more-herbs-per-node-more-black-lotus-wow-forever-hotfixes-for-december-17/",
+"auto": true
+},
 {
 "date": "2026-12-17",
 "title": "Additional Changes to Last Two Bosses of Hyjal Summit",
@@ -39,6 +47,22 @@
 "summary": "Raids are finally here in WoW: Forever, and there's been lots of community discussion about difficulty, consumables, and what a raid should actually be. Should consumables be added to vendors to reduce the cost?…",
 "category": "Community",
 "url": "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors",
+"auto": true
+},
+{
+"date": "2026-12-17",
+"title": "More Mana Potions and Herbalism Changes - WoW: Forever Hotfixes for December 17th",
+"summary": "Blizzard has announced hotfixes for today, which include more mana potion drops and herbalism changes! Continue reading »",
+"category": "Hotfix",
+"url": "https://www.wowhead.com/news=384290/more-mana-potions-and-herbalism-changes-wow-forever-hotfixes-for-december-17th",
+"auto": true
+},
+{
+"date": "2026-12-17",
+"title": "Massive Buffs to Herbalism in WoW: Forever - Black Lotus from Random Flowers",
+"summary": "Herbalism has just received a massive buff in WoW: Forever, as Black Lotus is dropping from random flowers and nodes are granting more herbs! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers",
 "auto": true
 },
 {
