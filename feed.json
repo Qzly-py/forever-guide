@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T16:18:36+00:00",
+"updated": "2026-12-18T21:11:36+00:00",
 "news": [
 {
 "date": "2026-12-18",
@@ -71,6 +71,54 @@
 "summary": "In the 13th episode of the PULL 10 podcast, Joardee is joined by special guests Emallson and Vel from Warcraft Logs! Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=384286/everything-about-warcraft-logs-the-pull-10-podcast-featuring-vel-and-emallson",
+"auto": true
+},
+{
+"date": "2026-12-18",
+"title": "[FIXED] NA Auction House Suddenly Disabled in WoW: Forever",
+"summary": "The Auction House is currently closed on NA servers in WoW: Forever and players are unable to purchase or sell items. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-18",
+"title": "Campfire Buffs No Longer Lost When Receiving Similar Buff in WoW: Forever",
+"summary": "Blizzard announced that Campfire buffs are no longer lost when receiving a similar class buff, and will return if the buff is removed. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff",
+"auto": true
+},
+{
+"date": "2026-12-18",
+"title": "WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap",
+"summary": "Blizzard has recapped some of the important WoW news this week, including the release date of WoW: Forever Hardcore, Patch 12.2 being delayed, and more! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384299/wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly",
+"auto": true
+},
+{
+"date": "2026-12-18",
+"title": "Camping Buffs No Longer Completely Removed by Class Buffs in WoW Forever",
+"summary": "Blizzard has made a change to the buffs you get from Camping objects to allow players to retain their effects when similar buffs expire. Previously, if you gained a similar class buff, the Camping version would be…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/camping-buffs-no-longer-completely-removed-by-class-buffs-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-18",
+"title": "Council of Thorns Boss Guide (Hyjal Summit)",
+"summary": "The Council of Thorns is the first boss encounter in the final wing of Hyjal Summit. This is a council fight with four druid bosses who share a health pool. The first 10 bosses of the raid must be cleared in order to…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/council-of-thorns/",
+"auto": true
+},
+{
+"date": "2026-12-18",
+"title": "Tracker Stillwind Boss Guide (Hyjal Summit)",
+"summary": "Tracker Stillwind is the last boss in the Southern Peaks wing of Hyjal Summit. He is a night elf hunter who must be cleared to gain access to the last three bosses of the raid. In this guide: Composition | Strategy |…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/tracker-stillwind/",
 "auto": true
 },
 {
@@ -3151,30 +3199,6 @@
 "summary": "Players who watched the Legendary crafting stream on Twitch have been awarded a Pouch of Violet Dust Toy via Twitch Drops! Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383748/secret-twitch-drop-awards-pouch-of-violet-dust-toy-in-wow-forever",
-"auto": true
-},
-{
-"date": "2026-11-04",
-"title": "Taldramir, the Whispering Wood Revealed as WoW: Forever Legendary",
-"summary": "Taldramir, the Whispering Wood has been revealed as WoW: Forever's new legendary! Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383747/taldramir-the-whispering-wood-revealed-as-wow-forever-legendary",
-"auto": true
-},
-{
-"date": "2026-11-04",
-"title": "The Questie Addon is Back in WoW: Forever",
-"summary": "If you played Classic in 2019 (and beyond), the Questie addon is likely a well-known name to you, and the addon is back in WoW: Forever. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383744/the-questie-addon-is-back-in-wow-forever",
-"auto": true
-},
-{
-"date": "2026-11-04",
-"title": "Twitch Teasing \"Major Reveal\" on Warcraft Twitch Stream",
-"summary": "Twitch is teasing a \"major reveal\" in an \"exciting moment you don't want to miss\" on the Warcraft Twitch Stream! Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383742/twitch-teasing-major-reveal-on-warcraft-twitch-stream",
 "auto": true
 }
 ]
