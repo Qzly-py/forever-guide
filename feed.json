@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T13:18:36+00:00",
+"updated": "2026-12-19T18:29:50+00:00",
 "news": [
 {
 "date": "2026-12-19",
@@ -7,6 +7,22 @@
 "summary": "Xbox has announced that a Warcraft television series is in the works! This series will be produced by Kilter Films, known for producing the popular TV series Westworld and Fallout. Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=384308/xbox-announces-warcraft-television-series",
+"auto": true
+},
+{
+"date": "2026-12-19",
+"title": "WoW Forever Will Not Always See Such Frequent Changes",
+"summary": "To wrap up a week of steady hotfixes, including some major changes to the new raids and loot, the developers have shared a message explaining that the current rate of changes is not to be expected going forward. The…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/wow-forever-will-not-always-see-such-frequent-changes/",
+"auto": true
+},
+{
+"date": "2026-12-19",
+"title": "Paladin & Warlock Riding Skill: WoW Forever Hotfixes for December 18",
+"summary": "Another set of hotfixes has gone out for WoW Forever, continuing a week of daily changes since the first raids came out. This round includes the change to Camping buffs that was announced earlier. The Winter Wonderform…",
+"category": "Hotfix",
+"url": "https://www.warcrafttavern.com/forever/news/paladin-warlock-riding-skill-wow-forever-hotfixes-for-december-18/",
 "auto": true
 },
 {
@@ -3183,22 +3199,6 @@
 "summary": "Blizzard has announced that portals have temporarily replaced some boats and zeppelins due to bugs. Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383758/temporary-portals-replace-boats-and-zeppelins-due-to-bugs",
-"auto": true
-},
-{
-"date": "2026-11-05",
-"title": "Blizzard Aware of Population Issues in Certain Areas",
-"summary": "Blizzard has announced that they are aware that certain areas are not feeling as populated as they should be and will be working on a fix tomorrow. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383757/blizzard-aware-of-population-issues-in-certain-areas",
-"auto": true
-},
-{
-"date": "2026-11-05",
-"title": "McDonald's Canada Offering WoW Game Time for Reward Points",
-"summary": "McDonald's Canada is offering new WoW reward redemptions on their app until November 23rd. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383745/mcdonalds-canada-offering-wow-game-time-for-reward-points",
 "auto": true
 }
 ]
