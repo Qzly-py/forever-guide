@@ -1,6 +1,14 @@
 {
-"updated": "2026-12-19T06:21:17+00:00",
+"updated": "2026-12-19T13:18:36+00:00",
 "news": [
+{
+"date": "2026-12-19",
+"title": "Xbox Announces Warcraft Television Series in Development",
+"summary": "Xbox has announced that a Warcraft television series is in the works! This series will be produced by Kilter Films, known for producing the popular TV series Westworld and Fallout. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384308/xbox-announces-warcraft-television-series",
+"auto": true
+},
 {
 "date": "2026-12-18",
 "title": "More Herbs Per Node & More Black Lotus: WoW Forever Hotfixes for December 17",
@@ -3191,14 +3199,6 @@
 "summary": "McDonald's Canada is offering new WoW reward redemptions on their app until November 23rd. Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383745/mcdonalds-canada-offering-wow-game-time-for-reward-points",
-"auto": true
-},
-{
-"date": "2026-11-04",
-"title": "The Great Outdoors Quest Bugged and How to Complete",
-"summary": "The tutorial quest for camping, \"The Great Outdoors,\" is slightly bugged, but players can quickly work around it. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383753/the-great-outdoors-quest-bugged-and-how-to-complete",
 "auto": true
 }
 ]
