@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T22:13:54+00:00",
+"updated": "2026-12-20T01:05:38+00:00",
 "news": [
 {
 "date": "2026-12-19",
@@ -23,6 +23,38 @@
 "summary": "Another set of hotfixes has gone out for WoW Forever, continuing a week of daily changes since the first raids came out. This round includes the change to Camping buffs that was announced earlier. The Winter Wonderform…",
 "category": "Hotfix",
 "url": "https://www.warcrafttavern.com/forever/news/paladin-warlock-riding-skill-wow-forever-hotfixes-for-december-18/",
+"auto": true
+},
+{
+"date": "2026-12-19",
+"title": "Rogue Addons & Macros",
+"summary": "This guide covers the best addons and macros for Rogues in both PvE and PvP content for WoW Forever. While the class barely requires any macros compared to others, using them can greatly enhance performance. In this…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/rogue-addons-macros/",
+"auto": true
+},
+{
+"date": "2026-12-19",
+"title": "Mage Addons & Macros",
+"summary": "This guide covers the best addons and macros for Mages in both PvE and PvP content for WoW Forever. Mages need very few macros since they are mostly hard-casters, so you won’t have to worry as much as other classes. In…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/mage-addons-macros/",
+"auto": true
+},
+{
+"date": "2026-12-19",
+"title": "Rogue Tier 1 Best-in-Slot (BiS) Gear Guide",
+"summary": "This guide covers all Best-in-Slot (BiS) gear that is available for Rogues in WoW Forever, including equipment from raids, dungeons, reputations, professions, and quests. In this guide: Armor | Accessories | Weapons…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/rogue-tier-1-bis/",
+"auto": true
+},
+{
+"date": "2026-12-19",
+"title": "Mage Tier 1 Best-in-Slot (BiS) Gear Guide",
+"summary": "This guide covers all Best-in-Slot (BiS) gear available for Mages in WoW Forever, including equipment from raids, dungeons, reputations, professions, and quests. In this guide: Armor | Accessories | Weapons Related…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/mage-tier-1-bis/",
 "auto": true
 },
 {
@@ -3167,38 +3199,6 @@
 "summary": "Taliesin and Evitel check out WoW: Forever, where it's going, and how it's different from Retail. Also Talebound, decor, and more. Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383691/the-weekly-reset-with-taliesin-and-evitel-forever-forever-talebound-and-more",
-"auto": true
-},
-{
-"date": "2026-11-05",
-"title": "How to Phase to See Group Members After Joining New Group",
-"summary": "When you join a new group in WoW: Forever, you'll have to manually trigger a phase transition to see your group members. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383761/how-to-phase-to-see-group-members-after-joining-new-group",
-"auto": true
-},
-{
-"date": "2026-11-05",
-"title": "WoW: Forever Known Issues After Launch",
-"summary": "Blizzard has posted known issues with WoW: Forever after yesterday's launch. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383760/wo-w-forever-known-issues",
-"auto": true
-},
-{
-"date": "2026-11-05",
-"title": "Earn 700 Discord Orbs with New WoW: Forever Quest",
-"summary": "Play WoW: Forever for 15 minutes and earn 700 Discord Orbs! Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383754/earn-700-discord-orbs-with-new-wow-forever-quest",
-"auto": true
-},
-{
-"date": "2026-11-05",
-"title": "Temporary Portals Replace Boats and Zeppelins Due to Bugs",
-"summary": "Blizzard has announced that portals have temporarily replaced some boats and zeppelins due to bugs. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383758/temporary-portals-replace-boats-and-zeppelins-due-to-bugs",
 "auto": true
 }
 ]
