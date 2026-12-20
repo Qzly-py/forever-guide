@@ -1,6 +1,14 @@
 {
-"updated": "2026-12-20T13:27:18+00:00",
+"updated": "2026-12-20T18:31:05+00:00",
 "news": [
+{
+"date": "2026-12-20",
+"title": "The Weekly Reset with Taliesin and Evitel: Forever, Eclipse, and the Upshot of Ion's Announcement",
+"summary": "Taliesin and Evitel check out the latest news for both Forever and Retail, take a look at what's coming in 12.2, and get into what Ion's announcement may mean for content and bugs going forward. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384269/the-weekly-reset-with-taliesin-and-evitel-forever-eclipse-and-the-upshot-of-ions",
+"auto": true
+},
 {
 "date": "2026-12-19",
 "title": "Xbox Announces Warcraft Television Series in Development",
@@ -3191,14 +3199,6 @@
 "summary": "Two Horde quests for Ruins of Lordaeron have new prerequisite quests on live servers! Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383769/new-prerequisites-required-for-ruins-of-lordaeron-dungeon-quests-in-wow-forever",
-"auto": true
-},
-{
-"date": "2026-11-05",
-"title": "The Weekly Reset with Taliesin and Evitel: Forever Forever? Talebound and More",
-"summary": "Taliesin and Evitel check out WoW: Forever, where it's going, and how it's different from Retail. Also Talebound, decor, and more. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383691/the-weekly-reset-with-taliesin-and-evitel-forever-forever-talebound-and-more",
 "auto": true
 }
 ]
