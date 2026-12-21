@@ -1,6 +1,30 @@
 {
-"updated": "2026-12-21T09:07:34+00:00",
+"updated": "2026-12-21T19:05:52+00:00",
 "news": [
+{
+"date": "2026-12-21",
+"title": "Mage Buffs Coming Tomorrow with Weekly Reset in WoW: Forever",
+"summary": "Blizzard has announced that mages are getting buffs with the weekly maintenance tomorrow! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384317/mage-buffs-coming-tomorrow-with-weekly-reset",
+"auto": true
+},
+{
+"date": "2026-12-21",
+"title": "Blizzard Once Again Confirms No Plans for WoW Token or Boost in Forever",
+"summary": "Blizzard has addressed the rumors on social media regarding the WoW Token in Forever, once again confirming that there are no plans for the token to be added to the game. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384316/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever",
+"auto": true
+},
+{
+"date": "2026-12-21",
+"title": "Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons",
+"summary": "Six Tier Tokens can be obtained across the three raids in WoW: Forever. Here's where to get each token! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384297/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons",
+"auto": true
+},
 {
 "date": "2026-12-20",
 "title": "The Weekly Reset with Taliesin and Evitel: Forever, Eclipse, and the Upshot of Ion's Announcement",
@@ -3175,30 +3199,6 @@
 "summary": "The first set of hotfixes are out for WoW: Forever, which fixes issues with various NPCs and spawns Deathstalker Erland faster for his quest! Continue reading »",
 "category": "Hotfix",
 "url": "https://www.wowhead.com/news=383778/wow-forever-hotfixes-november-5-2026-world-of-warcraft-blizzard-news",
-"auto": true
-},
-{
-"date": "2026-11-05",
-"title": "Minimum Deposit of 1 Silver Required to List Items on Auction House in WoW: Forever",
-"summary": "In WoW: Forever, listing an item on the Auction House always incurs a deposit of at least 1 silver. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383774/minimum-deposit-of-1-silver-required-to-list-items-at-auction-house-in-wow",
-"auto": true
-},
-{
-"date": "2026-11-05",
-"title": "Blizzard Investigating Issues with Certain Escort Quests in WoW: Forever",
-"summary": "Blizzard is investigating issues with certain quests in WoW: Forever. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383771/blizzard-investigating-issues-with-certain-escort-quests-in-wow-forever",
-"auto": true
-},
-{
-"date": "2026-11-05",
-"title": "New Prerequisites Required for Ruins of Lordaeron Dungeon Quests in WoW: Forever",
-"summary": "Two Horde quests for Ruins of Lordaeron have new prerequisite quests on live servers! Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383769/new-prerequisites-required-for-ruins-of-lordaeron-dungeon-quests-in-wow-forever",
 "auto": true
 }
 ]
