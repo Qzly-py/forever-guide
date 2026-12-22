@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T19:05:52+00:00",
+"updated": "2026-12-22T01:31:20+00:00",
 "news": [
 {
 "date": "2026-12-21",
@@ -23,6 +23,30 @@
 "summary": "Six Tier Tokens can be obtained across the three raids in WoW: Forever. Here's where to get each token! Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=384297/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons",
+"auto": true
+},
+{
+"date": "2026-12-21",
+"title": "Eighth Boss of Barrow Deeps Nerfed in WoW: Forever",
+"summary": "The raid nerfs continue, as the eighth boss of Barrow Deeps has just been nerfed! Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384318/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-21",
+"title": "Ranged Hunter Pre-Raid Best in Slot (BiS) Gear Guide",
+"summary": "This guide covers all of the best pre-raid gear that is available for both Marksmanship and Beast Mastery Hunters in WoW Forever, including best-in-slot equipment from dungeons, reputations, professions, and quests. In…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/ranged-hunter-pre-raid-bis/",
+"auto": true
+},
+{
+"date": "2026-12-21",
+"title": "Arcane & Fire Mage Buffs Coming to WoW Forever",
+"summary": "Blizzard has announced their intention to buff Arcane Mages and Fire Mages with weekly maintenance tomorrow, boosting a couple of the lowest-performing DPS specializations in the new raids. It sounds like these are the…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/",
 "auto": true
 },
 {
@@ -3175,30 +3199,6 @@
 "summary": "Dungeons are a great source of experience, but only if you have dungeon quests. Here's where to find all the dungeon quests for the first few dungeons. Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383768/every-quest-for-dungeons-up-to-level-20-in-wow-forever",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "Class Tuning Coming for Shamans, Warlocks & Hunter Pets in WoW Forever",
-"summary": "We’re two days into the launch of WoW Forever, and Blizzard has pinpointed a couple of problem areas for classes that they want to address with the first weekly maintenance on Tuesday, November 10th. Included in the…",
-"category": "Community",
-"url": "https://www.warcrafttavern.com/forever/news/class-tuning-coming-for-shamans-warlocks-hunter-pets-in-wow-forever/",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "Skyborne Druid Class Quests Guide",
-"summary": "Druids in WoW Forever learn some of their shapeshifting forms and other class abilities through a series of special class quests. Skyborne Druids get their own versions of some of these quests to reflect their unique…",
-"category": "Community",
-"url": "https://www.warcrafttavern.com/forever/guides/skyborne-druid-quests/",
-"auto": true
-},
-{
-"date": "2026-11-05",
-"title": "Various NPC Fixes and Deathstalker Erland Spawn Rate - WoW: Forever Hotfixes",
-"summary": "The first set of hotfixes are out for WoW: Forever, which fixes issues with various NPCs and spawns Deathstalker Erland faster for his quest! Continue reading »",
-"category": "Hotfix",
-"url": "https://www.wowhead.com/news=383778/wow-forever-hotfixes-november-5-2026-world-of-warcraft-blizzard-news",
 "auto": true
 }
 ]
