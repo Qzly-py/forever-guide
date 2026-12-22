@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T16:53:19+00:00",
+"updated": "2026-12-22T22:03:38+00:00",
 "news": [
 {
 "date": "2026-12-22",
@@ -23,6 +23,30 @@
 "summary": "There’s a rare mount that drops from the final boss of the Hyjal Summit raid, and it has just been renamed! Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-22",
+"title": "Nerfs to Dragonbreath Chili and Oil Consumables in WoW: Forever",
+"summary": "There are some nerfs to Dragonbreath Chili and Oil consumables in WoW: Forever. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384329/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever",
+"auto": true
+},
+{
+"date": "2026-12-22",
+"title": "Arcanum of Rapidity Enchant Buffed for Casters in WoW: Forever Hotfix",
+"summary": "In the latest hotfixes, the Arcanum of Rapidity enchant has been buffed for casters! Continue reading »",
+"category": "Hotfix",
+"url": "https://www.wowhead.com/news=384328/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix",
+"auto": true
+},
+{
+"date": "2026-12-22",
+"title": "Another Solo Farm Bites the Dust - Rogue DMT Nerfed",
+"summary": "Another solo farm nerf has been reported, this time targeting Rogues soloing the Dire Maul Tribute run. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384327/another-solo-farm-bites-the-dust-rogue-dmt-nerfed",
 "auto": true
 },
 {
@@ -3175,30 +3199,6 @@
 "summary": "Blizzard is addressing the issue of NPCs and mobs being briefly duplicated across each layer. Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383789/blizzard-fixing-issues-causing-duplicates-of-npcs-and-mobs",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "Minimum Deposit on AH Being Reduced to 1 Copper Soon in WoW: Forever",
-"summary": "Kris Zierhut has announced that the minimum deposit on the Auction House on WoW: Forever will be changed soon. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383786/minimum-deposit-on-ah-being-reduced-to-1-copper-soon-in-wow-forever",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "Shaman Talents Revisited Early Next Year - Blizzard Addresses Shaman Classic Discord Shutdown in WoW: Forever",
-"summary": "Blizzard has addressed the Shaman Classic Discord shutdown, noting that they are looking at revisiting Shaman talents, but no sooner than early next year. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383785/shaman-talents-revisited-early-next-year-blizzard-addresses-shaman-classic",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "The Adventure Begins in WoW: Forever, Stay Connected with Discord, and Taldramir Takes Shape in WoW Weekly",
-"summary": "Blizzard has released a new issue of their WoW Weekly blog post, recapping the Forever launch, Discord integration, and the reveal of a new Forever Legendary weapon. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383784/the-adventure-begins-in-wow-forever-stay-connected-with-discord-and-taldramir",
 "auto": true
 }
 ]
