@@ -1,6 +1,14 @@
 {
-"updated": "2026-12-22T01:31:20+00:00",
+"updated": "2026-12-22T09:01:14+00:00",
 "news": [
+{
+"date": "2026-12-22",
+"title": "Nythus the Dreambound Boss Guide (Hyjal Summit)",
+"summary": "Nythus the Dreambound is the penultimate boss of Hyjal Summit, accessed deep within The Rootspire after the Council of Thorns has been defeated. This mysterious, root-bound green dragon must be subdued in order to…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/nythus-the-dreambound/",
+"auto": true
+},
 {
 "date": "2026-12-21",
 "title": "Mage Buffs Coming Tomorrow with Weekly Reset in WoW: Forever",
@@ -47,6 +55,14 @@
 "summary": "Blizzard has announced their intention to buff Arcane Mages and Fire Mages with weekly maintenance tomorrow, boosting a couple of the lowest-performing DPS specializations in the new raids. It sounds like these are the…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-21",
+"title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
+"summary": "Shortly after last week's Krol'dok Stronghold fix, the Mage gold farm in Shaper's Terrace has now been hotfixed in WoW: Forever. Continue reading »",
+"category": "Hotfix",
+"url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
 "auto": true
 },
 {
@@ -3183,22 +3199,6 @@
 "summary": "New WoW: Forever icons have been added to Battle.net! Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383772/new-battle-net-icons-for-wow-forever",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "Four New Key Art Pieces for WoW: Forever Launch",
-"summary": "Blizzard has released beautiful new artwork for the WoW: Forever launch! Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383770/four-new-key-art-pieces-for-wow-forever-launch",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "Every Quest for Dungeons up to Level 20 in WoW: Forever",
-"summary": "Dungeons are a great source of experience, but only if you have dungeon quests. Here's where to find all the dungeon quests for the first few dungeons. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383768/every-quest-for-dungeons-up-to-level-20-in-wow-forever",
 "auto": true
 }
 ]
