@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T17:26:45+00:00",
+"updated": "2026-12-23T23:05:29+00:00",
 "news": [
 {
 "date": "2026-12-23",
@@ -7,6 +7,14 @@
 "summary": "In a recent announcement, WoW: China has announced recent action against private servers. Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=384336/wow-china-announces-recent-action-taken-against-private-servers-with-40-people",
+"auto": true
+},
+{
+"date": "2026-12-23",
+"title": "Transmute Crystals for Gold in Shaper’s Terrace in WoW Forever",
+"summary": "The new Shaper’s Terrace dungeon in WoW Forever has given new purpose to all those colorful power crystals you can pick up around Un’goro Crater, and a new way to earn some gold if you’re in the know. This method of…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/",
 "auto": true
 },
 {
@@ -3191,14 +3199,6 @@
 "summary": "The first set of class tuning adjustments has Hunter and Warlock pet changes and adjusts what stats Enhancement Shaman will want on their gear! Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383790/upcoming-pet-changes-for-hunters-and-warlocks-in-wow-forever-upcoming-class",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "Raid Rewards and PvP Balance - Crix Interview on WoW: Forever",
-"summary": "Crix interviewed Kris Zierhut and Tim Jones on WoW: Forever and discussed raid rewards, PvP balance and more! Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383787/raid-rewards-and-pvp-balance-crix-interview-on-wow-forever",
 "auto": true
 }
 ]
