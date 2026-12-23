@@ -1,6 +1,14 @@
 {
-"updated": "2026-12-23T10:15:10+00:00",
+"updated": "2026-12-23T17:26:45+00:00",
 "news": [
+{
+"date": "2026-12-23",
+"title": "WoW: China Announces Recent Action Taken Against Private Servers with 40 People Arrested",
+"summary": "In a recent announcement, WoW: China has announced recent action against private servers. Continue reading »",
+"category": "Community",
+"url": "https://www.wowhead.com/news=384336/wow-china-announces-recent-action-taken-against-private-servers-with-40-people",
+"auto": true
+},
 {
 "date": "2026-12-22",
 "title": "Nythus the Dreambound Boss Guide (Hyjal Summit)",
@@ -3191,14 +3199,6 @@
 "summary": "Crix interviewed Kris Zierhut and Tim Jones on WoW: Forever and discussed raid rewards, PvP balance and more! Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383787/raid-rewards-and-pvp-balance-crix-interview-on-wow-forever",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "Blizzard Fixing Issues Causing Duplicates of NPCs and Mobs",
-"summary": "Blizzard is addressing the issue of NPCs and mobs being briefly duplicated across each layer. Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383789/blizzard-fixing-issues-causing-duplicates-of-npcs-and-mobs",
 "auto": true
 }
 ]
