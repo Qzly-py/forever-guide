@@ -1,6 +1,22 @@
 {
-"updated": "2026-12-28T09:54:04+00:00",
+"updated": "2026-12-28T20:51:42+00:00",
 "news": [
+{
+"date": "2026-12-28",
+"title": "The Wild King Boss Guide (Hyjal Summit)",
+"summary": "The Wild King is the final boss of the Hyjal Summit raid and can only be reached when the other 12 boss encounters have been cleared. A night elf by the name of Valdrus Blackthorne, he is the leader of the Blackthorne…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/the-wild-king/",
+"auto": true
+},
+{
+"date": "2026-12-28",
+"title": "Don’t Forget to Open Your Winter Veil Presents in WoW Forever",
+"summary": "The Feast of Winter Veil has reached its culmination in WoW Forever, and the presents under the trees in Ironforge and Orgrimmar can be opened! Head to your faction’s holiday hub and open up to six gifts (based on your…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/dont-forget-to-open-your-winter-veil-presents-in-wow-forever/",
+"auto": true
+},
 {
 "date": "2026-12-23",
 "title": "WoW: China Announces Recent Action Taken Against Private Servers with 40 People Arrested",
@@ -3183,22 +3199,6 @@
 "summary": "The World First level 60 has been claimed in WoW: Forever. Congratulations! Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383797/world-first-level-60s-in-wow-forever-in-less-than-three-days",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "Many Class, Dungeon and Quest Fixes - WoW: Forever Hotfixes for November 6th",
-"summary": "Blizzard has posted WoW: Forever hotfixes for today, which includes a lot of class, dungeon, and questing fixes! Continue reading »",
-"category": "Hotfix",
-"url": "https://www.wowhead.com/news=383794/many-class-dungeon-and-quest-fixes-wow-forever-hotfixes-for-november-6th",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "Upcoming Pet Changes in WoW: Forever - Upcoming Class Tuning for November 10th",
-"summary": "The first set of class tuning adjustments has Hunter and Warlock pet changes and adjusts what stats Enhancement Shaman will want on their gear! Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383790/upcoming-pet-changes-for-hunters-and-warlocks-in-wow-forever-upcoming-class",
 "auto": true
 }
 ]
