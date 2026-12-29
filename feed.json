@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T12:41:20+00:00",
+"updated": "2026-12-29T20:49:49+00:00",
 "news": [
 {
 "date": "2026-12-29",
@@ -7,6 +7,14 @@
 "summary": "Ravus and Darlissa are a pair of demons who are fought together in the second half of the Barrow Deeps raid. To reach them, players must assemble the Brooch of the Wardens from fragments dropped by the first five bosses…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/guides/ravus-and-darlissa/",
+"auto": true
+},
+{
+"date": "2026-12-29",
+"title": "Understanding Spell Piercing",
+"summary": "One of the new additions to Forever is Spell Pierce stat. At a glance, this stat looks like a different way to word the Spell Penetration stat found in TBC through Cataclysm. While the two stats are very similar, Spell…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/spell-pierce/",
 "auto": true
 },
 {
@@ -3191,14 +3199,6 @@
 "summary": "Blizzard has tweeted some exciting news about WoW Forever: the new game mode is the largest launch in World of Warcraft history by peak concurrent player count. Given that information, the launch was remarkably smooth,…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/news/forever-is-world-of-warcrafts-biggest-launch-ever/",
-"auto": true
-},
-{
-"date": "2026-11-07",
-"title": "World First Level 60s in WoW Forever: Paladin, Shaman & 3 Mages",
-"summary": "The race to level 60 has ended just a little over 3 days after it began, with a full party of five sharing the top spot. The five winners were: Paladin – Cloud Bells Shaman – Lmgd Mmr Mage – Jokerd Prime Mage – Burning…",
-"category": "Community",
-"url": "https://www.warcrafttavern.com/forever/news/world-first-level-60s-in-wow-forever-paladin-shaman-3-mages/",
 "auto": true
 }
 ]
