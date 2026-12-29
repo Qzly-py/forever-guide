@@ -1,6 +1,14 @@
 {
-"updated": "2026-12-28T20:51:42+00:00",
+"updated": "2026-12-29T03:44:12+00:00",
 "news": [
+{
+"date": "2026-12-29",
+"title": "Ravus and Darlissa Boss Guide (Barrow Deeps)",
+"summary": "Ravus and Darlissa are a pair of demons who are fought together in the second half of the Barrow Deeps raid. To reach them, players must assemble the Brooch of the Wardens from fragments dropped by the first five bosses…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/ravus-and-darlissa/",
+"auto": true
+},
 {
 "date": "2026-12-28",
 "title": "The Wild King Boss Guide (Hyjal Summit)",
@@ -15,6 +23,22 @@
 "summary": "The Feast of Winter Veil has reached its culmination in WoW Forever, and the presents under the trees in Ironforge and Orgrimmar can be opened! Head to your faction’s holiday hub and open up to six gifts (based on your…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/news/dont-forget-to-open-your-winter-veil-presents-in-wow-forever/",
+"auto": true
+},
+{
+"date": "2026-12-28",
+"title": "Did You Know the Prairie Wolf Pup Companion Pet Can Do Tricks?",
+"summary": "It’s been just under two months since WoW Forever launched, and players are still uncovering some of the smaller, charming additions scattered throughout Azeroth. Among the cuter additions is a whole host of new…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/news/did-you-know-the-prairie-wolf-pup-companion-pet-can-do-tricks/",
+"auto": true
+},
+{
+"date": "2026-12-28",
+"title": "Del’lynar Songwood Boss Guide (Barrow Deeps)",
+"summary": "Del’lynar Songwood is an arcange mage boss in the second half of the Barrow Deeps raid. To reach them, players must assemble the Brooch of the Wardens from fragments dropped by the first five bosses in order to open a…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/dellynar-songwood/",
 "auto": true
 },
 {
@@ -3175,30 +3199,6 @@
 "summary": "The race to level 60 has ended just a little over 3 days after it began, with a full party of five sharing the top spot. The five winners were: Paladin – Cloud Bells Shaman – Lmgd Mmr Mage – Jokerd Prime Mage – Burning…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/news/world-first-level-60s-in-wow-forever-paladin-shaman-3-mages/",
-"auto": true
-},
-{
-"date": "2026-11-07",
-"title": "Voidwalker Health Increased: WoW Forever Hotfixes for November 6",
-"summary": "Blizzard has published a new set of hotfixes for WoW Forever, fixing several bugs for classes, quests, dungeons, and NPCs. Notably, the base health of the Warlock Voidwalker demon has been increased across all levels.…",
-"category": "Hotfix",
-"url": "https://www.warcrafttavern.com/forever/news/voidwalker-health-increased-wow-forever-hotfixes-for-november-6/",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "WoW: Forever Makes History with Biggest Launch Ever!",
-"summary": "Blizzard has revealed that WoW: Forever has achieved a historic launch with the biggest launch ever! Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383798/wow-forever-makes-history-with-biggest-launch-ever",
-"auto": true
-},
-{
-"date": "2026-11-06",
-"title": "World First Level 60s in WoW: Forever in Less Than Three Days",
-"summary": "The World First level 60 has been claimed in WoW: Forever. Congratulations! Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383797/world-first-level-60s-in-wow-forever-in-less-than-three-days",
 "auto": true
 }
 ]
