@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T17:42:26+00:00",
+"updated": "2026-12-30T23:41:02+00:00",
 "news": [
 {
 "date": "2026-12-30",
@@ -7,6 +7,14 @@
 "summary": "Umbrinoth is the ninth and final boss in the Barrow Deeps raid, a bonus boss who was kept secret until players discovered him after clearing the rest of the raid. This pit lord is not required to complete the raid’s…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/guides/umbrinoth/",
+"auto": true
+},
+{
+"date": "2026-12-30",
+"title": "Raid Composition & Buff Guide",
+"summary": "Deciding on the perfect raid team can be a confusing mess at the best of times. You want to make sure all of your bases are covered, everyone is adequately buffed, and your group can clear the content with minimal…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/raid-composition/",
 "auto": true
 },
 {
@@ -3191,14 +3199,6 @@
 "summary": "For the first time in years, players have seen GM characters in-game - many appeared to celebrate the launch of WoW: Forever! Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383796/gms-appeared-in-person-to-celebrate-the-launch-of-wow-forever",
-"auto": true
-},
-{
-"date": "2026-11-07",
-"title": "Black Market Auction House, Global Raid Launch, Quest Helpers - MrGM Interview on WoW: Forever",
-"summary": "MrGM interviewed Kris Zierhut and Josh Greenfield on WoW: Forever and discussed the Black Market Auction House, Quest Helpers and more Continue reading »",
-"category": "Community",
-"url": "https://www.wowhead.com/news=383781/black-market-auction-house-global-raid-launch-quest-helpers-mrgm-interview-on",
 "auto": true
 }
 ]
