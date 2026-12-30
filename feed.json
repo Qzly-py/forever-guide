@@ -1,6 +1,14 @@
 {
-"updated": "2026-12-29T20:49:49+00:00",
+"updated": "2026-12-30T01:53:53+00:00",
 "news": [
+{
+"date": "2026-12-30",
+"title": "Umbrinoth Boss Guide (Barrow Deeps)",
+"summary": "Umbrinoth is the ninth and final boss in the Barrow Deeps raid, a bonus boss who was kept secret until players discovered him after clearing the rest of the raid. This pit lord is not required to complete the raid’s…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/umbrinoth/",
+"auto": true
+},
 {
 "date": "2026-12-29",
 "title": "Ravus and Darlissa Boss Guide (Barrow Deeps)",
@@ -15,6 +23,14 @@
 "summary": "One of the new additions to Forever is Spell Pierce stat. At a glance, this stat looks like a different way to word the Spell Penetration stat found in TBC through Cataclysm. While the two stats are very similar, Spell…",
 "category": "Community",
 "url": "https://www.warcrafttavern.com/forever/guides/spell-pierce/",
+"auto": true
+},
+{
+"date": "2026-12-29",
+"title": "Sonya Darkhallow Boss Guide (Barrow Deeps)",
+"summary": "Sonya Darkhallow is the eighth boss in the Barrow Deeps raid and the final boss that is required for the raid’s Legacy challenge. Defeating her is necessary to face the secret/bonus boss, Umbrinoth. This encounter is…",
+"category": "Community",
+"url": "https://www.warcrafttavern.com/forever/guides/sonya-darkhallow/",
 "auto": true
 },
 {
@@ -3183,22 +3199,6 @@
 "summary": "MrGM interviewed Kris Zierhut and Josh Greenfield on WoW: Forever and discussed the Black Market Auction House, Quest Helpers and more Continue reading »",
 "category": "Community",
 "url": "https://www.wowhead.com/news=383781/black-market-auction-house-global-raid-launch-quest-helpers-mrgm-interview-on",
-"auto": true
-},
-{
-"date": "2026-11-07",
-"title": "Rogue Lockpicking Guide",
-"summary": "Lockpicking is a special feature of the Rogue class that retains much of its original flavor in WoW Forever! The ability lets Rogues break into most chests, doors, lockboxes, and strongboxes in Azeroth, opening up…",
-"category": "Community",
-"url": "https://www.warcrafttavern.com/forever/guides/lockpicking/",
-"auto": true
-},
-{
-"date": "2026-11-07",
-"title": "Forever is World of Warcraft’s Biggest Launch Ever",
-"summary": "Blizzard has tweeted some exciting news about WoW Forever: the new game mode is the largest launch in World of Warcraft history by peak concurrent player count. Given that information, the launch was remarkably smooth,…",
-"category": "Community",
-"url": "https://www.warcrafttavern.com/forever/news/forever-is-world-of-warcrafts-biggest-launch-ever/",
 "auto": true
 }
 ]
